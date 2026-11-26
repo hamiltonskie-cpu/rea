@@ -28,7 +28,7 @@ test("generates one-second candles at one-second UTC boundaries", () => {
     }
     assert.ok(candles.every((candle) => Number.isInteger(candle.time)));
 });
-test("generates each supported interval at its correct UTC duration", () => {
+test("generates each short interval at its correct UTC duration", () => {
     const cases = [
         ["15s", 15],
         ["2m", 120],
